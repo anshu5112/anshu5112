@@ -75,7 +75,7 @@ Business question: How does air quality in Delhi change across seasons and years
 
 - Website: https://anshukumari.co.in
 - GitHub: https://github.com/anshu5112
-- LinkedIn: https://www.linkedin.com/in/ADD-YOUR-LINKEDIN
+- LinkedIn: https://www.linkedin.com/in/anshu5112
 - Email: anshu.kumari.51102@gmail.com
 
 Thanks for visiting!
